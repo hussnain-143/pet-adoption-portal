@@ -1,0 +1,18 @@
+.filter-container {
+  margin: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  label {
+    font-size: 1em;
+    color: #333;
+  }
+
+  select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+  }
+}

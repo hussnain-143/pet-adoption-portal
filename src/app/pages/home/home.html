@@ -1,0 +1,7 @@
+<div class="home-container">
+  <h1>Pet Adoption Portal</h1>
+  <app-filter (filterChange)="onFilterChange($event)"></app-filter>
+  <div class="pet-list">
+    <app-pet-card *ngFor="let pet of pets" [pet]="pet"></app-pet-card>
+  </div>
+</div>

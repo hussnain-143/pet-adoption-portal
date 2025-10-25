@@ -1,0 +1,8 @@
+<div class="pet-card" (click)="viewDetails()">
+  <img [src]="pet.image" alt="{{ pet.name }}" class="pet-image">
+  <div class="pet-info">
+    <h3>{{ pet.name }}</h3>
+    <p>Type: {{ pet.type }}</p>
+    <p>Age: {{ pet.age }} years</p>
+  </div>
+</div>
